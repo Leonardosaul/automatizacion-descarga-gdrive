@@ -56,7 +56,6 @@ Una vez que tengas el entorno virtual activado (verás que el nombre `(venv)` ap
 
 ```
 pip install -r requirements.txt
-
 ```
 
 *(Nota: Asegúrate de que tu archivo `requirements.txt` incluya las librerías oficiales de Google: `google-api-python-client`, `google-auth-oauthlib` y `google-auth-httplib2`).*
@@ -75,7 +74,6 @@ pip install -r requirements.txt
 
 ```
 python main.py
-
 ```
 
 * **Nota de autenticación:** La primera vez que ejecutes el script, se abrirá automáticamente tu navegador web pidiéndote permiso para acceder a tu cuenta de Google. Al aceptar, se generará de forma automática el archivo **`token.json`** en tu proyecto para que las siguientes ejecuciones sean automáticas sin volver a iniciar sesión.
